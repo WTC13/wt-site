@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LandingPro - Landing Pages, Sites e SaaS</title>
+    <link rel="stylesheet" href="./public/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>    
+</head>
+<body class="bg-gray-900 text-white font-sans">
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-2xl font-bold bg-gradient-to-r from-orange-400 to-orange-600 bg-clip-text text-transparent">
+                            LandingPro
+                        </h1>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="hover:text-orange-400 px-3 py-2 text-sm font-medium transition-colors">Home</a>
+                        <a href="#services" class="hover:text-orange-400 px-3 py-2 text-sm font-medium transition-colors">Serviços</a>
+                        <a href="#portfolio" class="hover:text-orange-400 px-3 py-2 text-sm font-medium transition-colors">Portfólio</a>
+                        <a href="#stats" class="hover:text-orange-400 px-3 py-2 text-sm font-medium transition-colors">Resultados</a>
+                        <a href="#contact" class="hover:text-orange-400 px-3 py-2 text-sm font-medium transition-colors">Contato</a>
+                    </div>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-orange-400 hover:text-white">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-gray-800">
+                <a href="#home" class="block px-3 py-2 text-base font-medium text-orange-400 hover:text-white">Home</a>
+                <a href="#services" class="block px-3 py-2 text-base font-medium hover:text-orange-400">Serviços</a>
+                <a href="#portfolio" class="block px-3 py-2 text-base font-medium hover:text-orange-400">Portfólio</a>
+                <a href="#stats" class="block px-3 py-2 text-base font-medium hover:text-orange-400">Resultados</a>
+                <a href="#contact" class="block px-3 py-2 text-base font-medium hover:text-orange-400">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg min-h-screen flex items-center justify-center pt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="text-5xl md:text-7xl font-bold mb-8 leading-tight">
+                    <span class="text-white">Criamos</span>
+                    <span class="block bg-gradient-to-r from-orange-300 to-orange-500 bg-clip-text text-transparent">Landing Pages</span>
+                    <span class="text-white block">que Convertem</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-orange-100 mb-12 max-w-2xl mx-auto leading-relaxed">
+                    Transformamos visitantes em clientes com sites, landing pages e soluções SaaS que geram resultados reais.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="#contact" class="btn-hover bg-white text-gray-900 px-12 py-4 rounded-full text-xl font-semibold shadow-2xl">
+                        Fale Conosco Agora
+                    </a>
+                    <a href="#portfolio" class="btn-hover border-2 border-white text-white px-12 py-4 rounded-full text-xl font-semibold">
+                        Ver Portfólio
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-32 section-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-orange-400 to-orange-600 bg-clip-text text-transparent">
+                    Nossos Serviços
+                </h2>
+                <p class="text-xl text-gray-300 max-w-2xl mx-auto">
+                    Soluções completas para o seu negócio digital
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="group bg-gray-800 p-10 rounded-2xl hover:bg-orange-500/10 transition-all duration-300 border border-gray-700 hover:border-orange-500">
+                    <div class="w-20 h-20 bg-orange-500/20 group-hover:bg-orange-400 rounded-2xl flex items-center justify-center mb-6 mx-auto transition-colors">
+                        <svg class="w-10 h-10 text-orange-400 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-center">Landing Pages</h3>
+                    <p class="text-gray-300 text-center group-hover:text-white transition-colors mb-6">
+                        Páginas otimizadas para conversão máxima com design moderno e estratégias testadas.
+                    </p>
+                    <ul class="text-sm text-gray-400 space-y-2 mb-8">
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-2 text-orange-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>Design responsivo</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-2 text-orange-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>Copy persuasiva</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-2 text-orange-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>A/B Testing</li>
+                    </ul>
+                </div>
+                
+                <div class="group bg-gray-800 p-10 rounded-2xl hover:bg-orange-500/10 transition-all duration-300 border border-gray-700 hover:border-orange-500 relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-orange-500/5 to-transparent rounded-2xl"></div>
+                    <div class="w-20 h-20 bg-orange-500/20 group-hover:bg-orange-400 rounded-2xl flex items-center justify-center mb-6 mx-auto transition-colors relative z-10">
+                        <svg class="w-10 h-10 text-orange-400 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m0 0a9 9 0 019 9m-9-9a9 9 0 019-9" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-center relative z-10">Sites Completos</h3>
+                    <p class="text-gray-300 text-center group-hover:text-white transition-colors mb-6 relative z-10">
+                        Websites institucionais e corporativos com performance e design premium.
+                    </p>
+                    <ul class="text-sm text-gray-400 space-y-2 mb-8 relative z-10">
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-2 text-orange-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>SEO otimizado</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-2 text-orange-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>Velocidade máxima</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-2 text-orange-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>Blog integrado</li>
+                    </ul>
+                </div>
+                
+                <div class="group bg-gray-800 p-10 rounded-2xl hover:bg-orange-500/10 transition-all duration-300 border border-gray-700 hover:border-orange-500">
+                    <div class="w-20 h-20 bg-orange-500/20 group-hover:bg-orange-400 rounded-2xl flex items-center justify-center mb-6 mx-auto transition-colors">
+                        <svg class="w-10 h-10 text-orange-400 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-center">SaaS & Aplicações</h3>
+                    <p class="text-gray-300 text-center group-hover:text-white transition-colors mb-6">
+                        Plataformas SaaS customizadas com dashboards, integrações e escalabilidade.
+                    </p>
+                    <ul class="text-sm text-gray-400 space-y-2 mb-8">
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-2 text-orange-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>Dashboard custom</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-2 text-orange-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>APIs & Integrações</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-2 text-orange-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>Escalabilidade</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Carousel -->
+    <section id="portfolio" class="py-32 bg-gradient-to-b from-gray-900 to-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-orange-400 to-orange-600 bg-clip-text text-transparent">
+                    Nossos Projetos
+                </h2>
+                <p class="text-xl text-gray-300">
+                    Veja alguns dos nossos trabalhos mais recentes
+                </p>
+            </div>
+            
+            <div class="owl-carousel owl-theme portfolio-carousel">
+                <div class="item">
+                    <div class="bg-gray-800 rounded-2xl overflow-hidden shadow-2xl group hover:shadow-orange-500/25 transition-all duration-500">
+                        <div class="h-64 bg-gradient-to-br from-orange-500 to-orange-700 relative overflow-hidden">
+                            <div class="absolute inset-0 bg-black/30"></div>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <h3 class="text-2xl font-bold mb-2">E-commerce Tech</h3>
+                                <p class="text-orange-200">+450% conversões</p>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <p class="text-gray-300 mb-4">Landing page para e-commerce de tecnologia com foco em conversão.</p>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                                4.9/5.0
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="bg-gray-800 rounded-2xl overflow-hidden shadow-2xl group hover:shadow-orange-500/25 transition-all duration-500">
+                        <div class="h-64 bg-gradient-to-br from-purple-500 to-purple-700 relative overflow-hidden">
+                            <div class="absolute inset-0 bg-black/30"></div>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <h3 class="text-2xl font-bold mb-2">SaaS Dashboard</h3>
+                                <p class="text-orange-200">+1200 usuários</p>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <p class="text-gray-300 mb-4">Plataforma SaaS completa com dashboard administrativo.</p>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                                5.0/5.0
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="bg-gray-800 rounded-2xl overflow-hidden shadow-2xl group hover:shadow-orange-500/25 transition-all duration-500">
+                        <div class="h-64 bg-gradient-to-br from-blue-500 to-blue-700 relative overflow-hidden">
+                            <div class="absolute inset-0 bg-black/30"></div>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <h3 class="text-2xl font-bold mb-2">Site Corporativo</h3>
+                                <p class="text-orange-200">+300 leads/mês</p>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <p class="text-gray-300 mb-4">Website institucional para empresa de consultoria.</p>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                                4.8/5.0
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="bg-gray-800 rounded-2xl overflow-hidden shadow-2xl group hover:shadow-orange-500/25 transition-all duration-500">
+                        <div class="h-64 bg-gradient-to-br from-green-500 to-green-700 relative overflow-hidden">
+                            <div class="absolute inset-0 bg-black/30"></div>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <h3 class="text-2xl font-bold mb-2">Startup Landing</h3>
+                                <p class="text-orange-200">+890 inscritos</p>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <p class="text-gray-300 mb-4">Landing page para lançamento de startup de SaaS.</p>
+                            <div class="flex items-center text-sm text-gray-400">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                                4.9/5.0
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="stats" class="py-32 section-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-orange-400 to-orange-600 bg-clip-text text-transparent">
+                    Resultados Comprovados
+                </h2>
+                <p class="text-xl text-gray-300">
+                    Números que falam por si
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                
+                <div class="space-y-12">
+                    <div class="text-center">
+                        <div class="text-5xl md:text-7xl font-bold bg-gradient-to-r from-orange-400 to-orange-600 bg-clip-text text-transparent mb-4 stats-number" data-target="127">0</div>
+                        <div class="text-xl font-semibold text-gray-300">Projetos Entregues</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-5xl md:text-7xl font-bold bg-gradient-to-r from-orange-400 to-orange-600 bg-clip-text text-transparent mb-4 stats-number" data-target="98">0</div>
+                        <div class="text-xl font-semibold text-gray-300">% Satisfação</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-5xl md:text-7xl font-bold bg-gradient-to-r from-orange-400 to-orange-600 bg-clip-text text-transparent mb-4 stats-number" data-target="2450">0</div>
+                        <div class="text-xl font-semibold text-gray-300">Clientes Atendidos</div>
+                    </div>
+                </div>
+                
+                
+                <div class="bg-gray-800/50 backdrop-blur-sm rounded-3xl p-8 border border-gray-700 h-96 flex items-center justify-center">
+                    <div class="w-full h-80">
+                        <canvas id="conversionChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="py-32 hero-bg">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="bg-white/10 backdrop-blur-xl rounded-3xl p-12 border border-white/20">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    Pronto para Transformar
+                    <span class="block bg-gradient-to-r from-orange-400 to-orange-600 bg-clip-text text-transparent">Seu Negócio?</span>
+                </h2>
+                <p class="text-xl md:text-2xl text-orange-100 mb-12 max-w-2xl mx-auto leading-relaxed">
+                    Fale com nossos especialistas e descubra como podemos aumentar suas conversões.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-6 justify-center items-center mb-12">
+                    <a href="mailto:contato@landingpro.com.br" class="btn-hover bg-white text-gray-900 px-12 py-4 rounded-full text-xl font-semibold shadow-2xl w-full sm:w-auto text-center">
+                        contato@landingpro.com.br
+                    </a>
+                    <a href="https://wa.me/5511999999999" class="btn-hover bg-green-500 text-white px-12 py-4 rounded-full text-xl font-semibold shadow-2xl w-full sm:w-auto text-center hover:bg-green-600">
+                        WhatsApp
+                    </a>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 mt-16">
+                    <div>
+                        <div class="text-3xl mb-4">📍 São Paulo, SP</div>
+                        <div class="text-lg text-orange-100">Atendemos todo Brasil</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl mb-4">⚡ Entrega em 7 dias</div>
+                        <div class="text-lg text-orange-100">Projetos urgentes</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl mb-4">💰 A partir de R$2.500</div>
+                        <div class="text-lg text-orange-100">Landing pages básicas</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h3 class="text-2xl font-bold mb-4 bg-gradient-to-r from-orange-400 to-orange-600 bg-clip-text text-transparent">
+                    LandingPro
+                </h3>
+                <p class="text-gray-400 mb-6">Transformando visitantes em clientes desde 2023</p>
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="#" class="text-orange-400 hover:text-white transition-colors text-2xl"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="text-orange-400 hover:text-white transition-colors text-2xl"><i class="fab fa-behance"></i></a>
+                    <a href="#" class="text-orange-400 hover:text-white transition-colors text-2xl"><i class="fab fa-dribbble"></i></a>
+                </div>
+                <div class="text-sm text-gray-500">
+                    © 2024 LandingPro. Todos os direitos reservados.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="./public/js/script.js"></script>
+</body>
+</html>
